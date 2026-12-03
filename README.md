@@ -194,3 +194,7 @@ La cause de l'écart dans la session antérieure reste **non confirmée**. Un an
 Limites : cette vérification manuelle porte uniquement sur le compteur et sa remise à zéro dans les situations rapportées. Elle ne valide pas l'ensemble du jeu ou de l'API sur GitHub Pages. La date exacte des essais, la version de Chrome et la version des ressources chargées ne sont pas renseignées. Les autres vérifications encore ouvertes restent celles documentées ci-dessus : Firefox/Safari, appareils physiques, accessibilité manuelle et lecteur d'écran, outil enseignant et essais sur deux architectures. Les spécifications PDF et le modèle du cours ne sont pas disponibles dans cet espace de travail ; aucune nouvelle vérification de conformité à ces documents n'est revendiquée.
 
 Cette mise à jour modifie uniquement `README.md`. Le contenu et le diff documentaire sont vérifiés ; aucun nouveau test du jeu n'est exécuté, et les résultats automatisés précédents restent des résultats historiques. Cette mise à jour documentaire ne modifie pas le site publié ; sa fusion dans `main` reste soumise à relecture.
+
+## Retour sur le jeu d'un camarade
+
+J'ai testé le jeu d'un camarade sur mon ordinateur. J'ai pu sélectionner quatre couleurs et soumettre une proposition. Les indices et l'historique étaient clairement affichés. L'interface était facile à comprendre.
