@@ -195,6 +195,12 @@ Limites : cette vérification manuelle porte uniquement sur le compteur et sa re
 
 Cette mise à jour modifie uniquement `README.md`. Le contenu et le diff documentaire sont vérifiés ; aucun nouveau test du jeu n'est exécuté, et les résultats automatisés précédents restent des résultats historiques. Cette mise à jour documentaire ne modifie pas le site publié ; sa fusion dans `main` reste soumise à relecture.
 
+## Test sur smartphone réel
+
+Le 3 décembre 2026, l’utilisateur a testé manuellement le jeu publié sur GitHub Pages avec Safari sur un iPhone 13. Il a sélectionné quatre couleurs et l’interface a affiché « 4/4 couleurs sélectionnées ». Il a soumis plusieurs propositions et obtenu un retour indiquant le numéro de la tentative et les nombres de couleurs bien placées et de couleurs mal placées.
+
+Aucun problème bloquant n’a été observé. Ce test manuel n’est pas exhaustif et se limite aux actions décrites ci-dessus sur cet appareil et ce navigateur.
+
 ## Retour sur le jeu d'un camarade
 
 J'ai testé le jeu d'un camarade sur mon ordinateur. J'ai pu sélectionner quatre couleurs et soumettre une proposition. Les indices et l'historique étaient clairement affichés. L'interface était facile à comprendre.
